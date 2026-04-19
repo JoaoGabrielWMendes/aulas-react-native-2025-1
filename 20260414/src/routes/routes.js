@@ -1,6 +1,7 @@
 import { NavigationContainer } from "@react-navigation/native";
 import { createStackNavigator } from "@react-navigation/stack";
 import ProductList from "../screens/ProductList";
+import ProductDetail from "../screens/ProductDetail";
 
 const AppStack = createStackNavigator();
 
